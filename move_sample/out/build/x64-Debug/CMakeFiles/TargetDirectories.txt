@@ -1,0 +1,3 @@
+C:/Users/joral/OneDrive/Escritorio/edacup-0.4/edacup/move_sample/out/build/x64-Debug/CMakeFiles/move_sample.dir
+C:/Users/joral/OneDrive/Escritorio/edacup-0.4/edacup/move_sample/out/build/x64-Debug/CMakeFiles/edit_cache.dir
+C:/Users/joral/OneDrive/Escritorio/edacup-0.4/edacup/move_sample/out/build/x64-Debug/CMakeFiles/rebuild_cache.dir
